@@ -7,6 +7,10 @@ from pages.confirm_window_page import ConfirmWindowPage
 
 class TestOrderNumberInWork:
 
+    @allure.title('Проверка появления номера оформленного заказа в разделе "В работе"') 
+    @allure.description('Заходим в уже созданный аккаунт, создаем бургер, нажимаем на кнопку "Оформить заказ". ' \
+    'Сохраняем номер заказа в переменную "order_number", переходим в раздел "Лента заказов". ' \
+    'Проверяем, что созданный заказ действительно находится в разделе "В работе". ')
     def test_order_number_is_in_section_work(self, driver):
 
         main_page = MainPage(driver)

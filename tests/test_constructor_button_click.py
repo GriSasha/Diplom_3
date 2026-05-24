@@ -3,7 +3,9 @@ from urls import Urls
 from pages.main_page import MainPage
 
 class TestConstructorButtonClick:
-
+    @allure.title('Проверка перехода по клику на кнопку "Конструктор"') 
+    @allure.description('Дожидаемся загрузки заголовка главной страницы, кликаем на кнопку "Конструктор", ' \
+    'проверяем заголовок раздела "Конструктор".')
     def test_constructor_button_click(self, driver):
 
         page = MainPage(driver)

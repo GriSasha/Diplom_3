@@ -5,6 +5,9 @@ from pages.order_list_page import OrderListPage
 
 class TestOrderLinkButtonClick:
 
+    @allure.title('Проверка перехода по клику на кнопку "Лента Заказов"') 
+    @allure.description('Дожидаемся загрузки заголовка главной страницы, кликаем на кнопку "Лента заказов", ' \
+    'проверяем заголовок раздела "Лента заказов".')
     def test_order_list_button_click(self, driver):
 
         page = MainPage(driver)

@@ -7,6 +7,11 @@ from pages.confirm_window_page import ConfirmWindowPage
 
 class TestTodayOrderCounter:
 
+    @allure.title('Проверка увеличения счетчика "Выполнено за сегодня" при создании заказа') 
+    @allure.description("Заходим в уже созданный аккаунт, переходим в раздел 'Лента заказов', " \
+    "записываем в переменную 'before_orders' исходное количество заказов за сегодня. " \
+    "Далее преходим в раздел 'Конструктор', собираем бургер, создаем заказ, " \
+    "убеждаемся, что число из переменной 'before_orders' меньше, чем после создания нового заказа.")
     def test_today_order_counter_increase(self, driver):
 
         main_page = MainPage(driver)

@@ -4,7 +4,9 @@ from pages.main_page import MainPage
 from pages.ingredient_details_page import IngredientDetailsPage
 
 class TestCloseDetailsWindow:
-
+    @allure.title('Проверка закрытия окна "Детали ингредиента"') 
+    @allure.description('Кликаем на булочку, дожидаемся открытия окна "Детали ингредиента", ' \
+    'кликаем на кнопку закрытия. Дожидаемся, что окно действительно закрылось.')
     def test_close_details_window(self, driver):
 
         page = MainPage(driver)
